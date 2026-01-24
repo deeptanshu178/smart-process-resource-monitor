@@ -1,4 +1,4 @@
-# Smart Process & Resource Monitor (Fixed Version)
+# Smart Process & Resource Monitor 
 
 A Java-based Operating System simulation project.
 
